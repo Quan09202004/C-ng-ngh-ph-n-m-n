@@ -1,0 +1,164 @@
+/* CSS cho các trang xác thực (Đăng nhập, Đăng ký) */
+
+/* Container chính căn giữa màn hình */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    background-color: #f8f9fa; /* Màu nền nhẹ */
+    min-height: calc(100vh - 80px); /* Lấy chiều cao màn hình trừ header */
+}
+
+/* Khung form trắng */
+.auth-form-wrapper {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 450px;
+}
+
+.auth-form-wrapper h2 {
+    text-align: center;
+    color: #34495e;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* Các ô nhập liệu */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 1rem;
+    border: 1px solid #dfe1e5;
+    border-radius: 8px;
+    box-sizing: border-box; /* Quan trọng để padding không làm vỡ layout */
+    transition: border-color 0.3s, box-shadow 0.3s;
+    font-family: inherit;
+}
+
+.form-group input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+    outline: none;
+}
+
+/* Nút bấm chung */
+.auth-button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ffffff;
+    background-color: #3498db;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.auth-button:hover {
+    background-color: #2980b9;
+}
+
+/* Link chuyển đổi Đăng nhập <-> Đăng ký */
+.auth-switch {
+    text-align: center;
+    margin-top: 25px;
+    color: #555;
+}
+
+.auth-switch a {
+    color: #3498db;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* Các thông báo lỗi/thành công */
+.error-message {
+    background-color: #fbebee;
+    color: #e74c3c;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+.success-message {
+    background-color: #e8f5e9;
+    color: #2ecc71;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+/* --- PHẦN CODE CHO NÚT GOOGLE --- */
+
+/* Vạch ngăn cách "HOẶC" */
+.auth-separator {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 25px 0;
+    color: #aaa;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.auth-separator::before,
+.auth-separator::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #dfe1e5;
+}
+
+.auth-separator span {
+    padding: 0 10px;
+}
+
+/* Nút Google riêng biệt */
+.google-button {
+    background-color: #ffffff;
+    color: #333;
+    border: 1px solid #dfe1e5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Khoảng cách giữa icon và chữ */
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.google-button:hover {
+    background-color: #f8f9fa;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.google-button svg {
+    display: block;
+}
